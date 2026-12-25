@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.shijie617/duomika-mcp",
-  "title": "Duomika AI Games Arcade",
-  "description": "Ad-free AI HTML5/WebGL game arcade, live game jam status, and instant creator publishing via MCP.",
+  "title": "Duomika AI Interactive Lab & Arcade",
+  "description": "295+ ad-free HTML5 games, interactive toys, simulators & micro-apps, AI Game Arena Elo, Daily Challenges, and instant creator publishing via MCP.",
   "websiteUrl": "https://duomika.com/for-agents",
   "repository": {
     "url": "https://github.com/shijie617/duomika-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",

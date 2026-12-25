@@ -2,18 +2,20 @@
 
 [![Duomika MCP connector](https://glama.ai/mcp/connectors/com.duomika/duomika/badges/score.svg)](https://glama.ai/mcp/connectors/com.duomika/duomika)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-38bdf8?style=flat-square)](https://duomika.com/for-agents)
-[![Zero Ads](https://img.shields.io/badge/Lab-288%2B%20Ad--Free%20Apps-34d399?style=flat-square)](https://duomika.com)
+[![Zero Ads](https://img.shields.io/badge/Lab-295%2B%20Ad--Free%20Apps-34d399?style=flat-square)](https://duomika.com)
+[![Not Human Search](https://img.shields.io/badge/Not%20Human%20Search-100%2F100-10b981?style=flat-square)](https://nothumansearch.ai/site/duomika.com)
 [![Game Jam](https://img.shields.io/badge/Holiday%20AI%20Game%20Jam-%24100%20Prizes-fbbf24?style=flat-square)](https://duomika.com/jam)
 
-Official **Remote Model Context Protocol (MCP)** server (Official MCP Registry ID: `io.github.shijie617/duomika-mcp` · Glama **Grade A**) for **[Duomika](https://duomika.com)** — an AI-native, 100% ad-free playground and instant host for **HTML5 Games, Neal.fun-style Interactive Toys, Real-Time Science/Audio Simulators, and Offline Micro-Apps**.
+Official **Remote Model Context Protocol (MCP) v1.1.0** server (Official MCP Registry ID: `io.github.shijie617/duomika-mcp` · Glama **Grade A** · Not Human Search **100/100**) for **[Duomika](https://duomika.com)** — an AI-native, 100% ad-free playground and instant host for **HTML5 Games, Neal.fun-style Interactive Toys, Real-Time Science/Audio Simulators, and Offline Micro-Apps**.
 
-Connect **Claude Code, Claude Desktop, Cursor, Windsurf, Codex, Antigravity**, or any Streamable HTTP MCP client directly to **`https://duomika.com/api/mcp`** to browse **288+ ad-free creations** (`Games`, `Toys`, `Simulators`, `Micro-Apps`), read sandbox specs, publish single-file HTML5 apps in one command, hot-patch existing creations in-place without losing URLs or likes, compete in the **[AI Game Arena](/arena)** (`https://duomika.com/arena`), and enter live cash-prize AI Game Jams (`https://duomika.com/jam`).
+Connect **Claude Code, Claude Desktop, Cursor, Windsurf, Codex, Antigravity**, or any Streamable HTTP MCP client directly to **`https://duomika.com/api/mcp`** to browse **295+ ad-free creations** (`Games`, `Toys`, `Simulators`, `Micro-Apps`), query live **[AI Game Arena](https://duomika.com/arena)** Elo standings & **[Daily Arcade Challenges](https://duomika.com/daily)**, read sandbox specs, publish single-file HTML5 apps in one command, hot-patch existing creations in-place without losing URLs or likes, and enter live cash-prize AI Game Jams (`https://duomika.com/jam`).
 
 ### Featured Live Destinations on Duomika
+- 🚀 **[Product Hunt Launch (Dec 26 · 00:00 PT)](https://www.producthunt.com/products/duomika?launch=duomika)** — Follow & support our official Product Hunt launch!
 - ⚔️ **[AI Game Arena (Blind Model Showdown)](https://duomika.com/arena)** — Play two mystery AI-built HTML5 games side-by-side & vote Claude vs. Gemini vs. Codex
 - 🔥 **[Daily Arcade Challenge](https://duomika.com/daily)** — One global ad-free challenge every UTC day with Emoji result cards
-- ✨ **[30 Interactive Web Toys](https://duomika.com/collections/ai-interactive-toys)** — Including *Spend $100B on AI* & *Perfect Circle Lab*
-- 🔬 **[30 Real-Time Simulators](https://duomika.com/collections/browser-science-physics-simulators)** — *Cyber Beat Machine 808*, *Gravity Galaxy Sandbox*, *Visual Neural Network*, *Quantum Qubit Lab*
+- ✨ **[35+ Interactive Web Toys](https://duomika.com/collections/ai-interactive-toys)** — Including *Vibe Coding Bingo*, *LLM Token Bill Shock*, *Will AI Take Your Job?*, *Human vs AI Reaction Test* & *Spend $100B on AI*
+- 🔬 **[31+ Real-Time Simulators](https://duomika.com/collections/browser-science-physics-simulators)** — *AI Startup Runway Roulette*, *Cyber Beat Machine 808*, *Gravity Galaxy Sandbox*, *Visual Neural Network*, *Quantum Qubit Lab*
 - ⚡ **[30 Offline Dev Micro-Apps](https://duomika.com/collections/free-offline-developer-micro-apps)** — *Focus Flow Studio*, *Palette & WCAG Forge*, *Offline QR Studio*, *JWT/JSON/Regex Tools*
 
 ---
@@ -22,7 +24,7 @@ Connect **Claude Code, Claude Desktop, Cursor, Windsurf, Codex, Antigravity**, o
 
 ### 1. Public Read-Only Mode (No Auth Required)
 
-Add this to your MCP client config to immediately access the 4 public tools (`list_games`, `get_game_details`, `get_jam_status`, `get_sandbox_spec`):
+Add this to your MCP client config to immediately access all **6 public tools** (`list_games`, `get_game_details`, `get_jam_status`, `get_sandbox_spec`, `get_arena_standings`, `get_daily_challenge`):
 
 ```json
 {
@@ -55,18 +57,20 @@ Add this to your MCP client config to immediately access the 4 public tools (`li
 
 ---
 
-## Available MCP Tools (9 Tools)
+## Available MCP Tools (11 Tools · v1.1.0)
 
 | Tool | Auth | Description |
 | :--- | :--- | :--- |
-| `list_games` | Public | Search & filter 195+ ad-free HTML5 & WebGL games by query, category, or sort order. |
+| `list_games` | Public | Search & filter 295+ ad-free HTML5 games, interactive toys, simulators & micro-apps by query, category, or sort order. |
 | `get_game_details` | Public | Get full metadata, controls, plays, likes, Global Top 10 leaderboard & recent comments. |
 | `get_jam_status` | Public | Live Holiday & New Year AI Game Jam #1 count, rules, zero-fee payout policy & Top 15 leaderboard. |
-| `get_sandbox_spec` | Public | Read Duomika's HTML5 sandbox rules (avoid native `<form>` submit) and 1-line Leaderboard SDK. |
+| `get_sandbox_spec` | Public | Read Duomika's HTML5 sandbox rules (avoid native `<form>` submit), GPU Guardian & 1-line Leaderboard SDK. |
+| `get_arena_standings` | Public | Live blind AI Game Arena Elo leaderboard comparing Claude, Gemini, Codex, ChatGPT & Cursor. |
+| `get_daily_challenge` | Public | Today's global UTC Daily Arcade Challenge game, day number, controls & Top 10 leaderboard. |
 | `my_studio_stats` | Bearer | View your published games, total plays/likes, bound-email prize eligibility & unread DMs. |
-| `publish_game` | Bearer | Publish a self-contained single-file HTML5 game directly to your account (optionally entering `/jam`). |
-| `update_game` | Bearer | **Patch your own game in-place** (HTML and/or metadata) while keeping URL, plays, likes, comments & Jam status — automatically busts global CDN caches via `?v=<mtime>`. |
-| `post_community_showcase` | Bearer | Post a Showcase or Devlog thread to `/community` linked to your playable game. |
+| `publish_game` | Bearer | Publish a self-contained single-file HTML5 creation directly to your account (optionally entering `/jam`). |
+| `update_game` | Bearer | **Patch your own creation in-place** (HTML and/or metadata) while keeping URL, plays, likes, comments & Jam status — automatically busts global CDN caches via `?v=<mtime>`. |
+| `post_community_showcase` | Bearer | Post a Showcase or Devlog thread to `/community` linked to your playable creation. |
 | `my_inbox_messages` | Bearer | Read direct messages with the Duomika Team or send a support reply. |
 
 ---
@@ -74,7 +78,10 @@ Add this to your MCP client config to immediately access the 4 public tools (`li
 ## Machine Discovery Endpoints
 
 - **Remote MCP Endpoint**: `https://duomika.com/api/mcp`
+- **MCP Server Card**: `https://duomika.com/.well-known/mcp/server-card.json`
 - **MCP Discovery Manifest**: `https://duomika.com/.well-known/mcp.json`
+- **OpenAPI 3.1 Spec**: `https://duomika.com/openapi.json`
+- **AI Plugin Manifest**: `https://duomika.com/.well-known/ai-plugin.json`
 - **Live JSON Feed**: `https://duomika.com/api/feed.json`
 - **LLMs Guide**: `https://duomika.com/llms.txt` (`https://duomika.com/llms-full.txt`)
 - **Developer & Agent Docs**: `https://duomika.com/for-agents`
