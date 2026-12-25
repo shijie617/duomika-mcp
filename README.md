@@ -55,6 +55,40 @@ Add this to your MCP client config to immediately access all **6 public tools** 
 }
 ```
 
+### 3. Local Stdio Mode (Zero-Dependency Node.js Bridge / Docker)
+
+For stdio-only MCP clients (e.g. legacy Claude Desktop configs), run the zero-dependency Node.js (`>=18`) stdio bridge included in this repository:
+
+```json
+{
+  "mcpServers": {
+    "duomika": {
+      "command": "npx",
+      "args": ["-y", "github:shijie617/duomika-mcp"],
+      "env": {
+        "DUOMIKA_MCP_TOKEN": "dmk_live_OPTIONAL_CREATOR_TOKEN"
+      }
+    }
+  }
+}
+```
+
+Or run via Docker:
+
+```bash
+docker build -t duomika-mcp .
+docker run -i --rm duomika-mcp
+```
+
+---
+
+## Try Online on Glama
+
+You can explore Duomika's MCP server on **[Glama](https://glama.ai/mcp/connectors/com.duomika/duomika)** before installing it:
+
+- Browse all 11 available tools and inspect the server's **Grade A** quality score
+- Test live zero-auth tool calls (`list_games`, `get_arena_standings`, `get_daily_challenge`, `get_jam_status`) online using **[MCP Inspector](https://glama.ai/mcp/inspector)**
+
 ---
 
 ## Available MCP Tools (11 Tools · v1.1.0)

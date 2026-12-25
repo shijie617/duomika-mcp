@@ -1,0 +1,32 @@
+{
+  "name": "duomika-mcp",
+  "version": "1.2.0",
+  "description": "Official MCP server (Stdio bridge + Streamable HTTP) for Duomika — 300+ ad-free AI HTML5 games, interactive toys, simulators, micro-apps, AI Game Arena & instant publishing.",
+  "type": "module",
+  "bin": {
+    "duomika-mcp": "./bin/duomika-mcp.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/duomika-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "duomika",
+    "html5",
+    "games",
+    "ai-agents",
+    "claude",
+    "cursor",
+    "codex"
+  ],
+  "homepage": "https://duomika.com/for-agents",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shijie617/duomika-mcp.git"
+  },
+  "license": "MIT"
+}
