@@ -2,19 +2,19 @@
 
 [![Duomika MCP connector](https://glama.ai/mcp/connectors/com.duomika/duomika/badges/score.svg)](https://glama.ai/mcp/connectors/com.duomika/duomika)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-38bdf8?style=flat-square)](https://duomika.com/for-agents)
-[![Zero Ads](https://img.shields.io/badge/Lab-295%2B%20Ad--Free%20Apps-34d399?style=flat-square)](https://duomika.com)
+[![Zero Ads](https://img.shields.io/badge/Lab-300%2B%20Ad--Free%20Apps-34d399?style=flat-square)](https://duomika.com)
 [![Not Human Search](https://img.shields.io/badge/Not%20Human%20Search-100%2F100-10b981?style=flat-square)](https://nothumansearch.ai/site/duomika.com)
 [![Game Jam](https://img.shields.io/badge/Holiday%20AI%20Game%20Jam-%24100%20Prizes-fbbf24?style=flat-square)](https://duomika.com/jam)
 
 Official **Remote Model Context Protocol (MCP) v1.1.0** server (Official MCP Registry ID: `io.github.shijie617/duomika-mcp` · Glama **Grade A** · Not Human Search **100/100**) for **[Duomika](https://duomika.com)** — an AI-native, 100% ad-free playground and instant host for **HTML5 Games, Neal.fun-style Interactive Toys, Real-Time Science/Audio Simulators, and Offline Micro-Apps**.
 
-Connect **Claude Code, Claude Desktop, Cursor, Windsurf, Codex, Antigravity**, or any Streamable HTTP MCP client directly to **`https://duomika.com/api/mcp`** to browse **295+ ad-free creations** (`Games`, `Toys`, `Simulators`, `Micro-Apps`), query live **[AI Game Arena](https://duomika.com/arena)** Elo standings & **[Daily Arcade Challenges](https://duomika.com/daily)**, read sandbox specs, publish single-file HTML5 apps in one command, hot-patch existing creations in-place without losing URLs or likes, and enter live cash-prize AI Game Jams (`https://duomika.com/jam`).
+Connect **Claude Code, Claude Desktop, Cursor, Windsurf, Codex, Antigravity**, or any Streamable HTTP MCP client directly to **`https://duomika.com/api/mcp`** to browse **300+ ad-free creations** (`Games`, `Toys`, `Simulators`, `Micro-Apps`), query live **[AI Game Arena](https://duomika.com/arena)** Elo standings & **[Daily Arcade Challenges](https://duomika.com/daily)**, read sandbox specs, publish single-file HTML5 apps in one command, hot-patch existing creations in-place without losing URLs or likes, and enter live cash-prize AI Game Jams (`https://duomika.com/jam`).
 
 ### Featured Live Destinations on Duomika
 - 🚀 **[Product Hunt Launch (Dec 26 · 00:00 PT)](https://www.producthunt.com/products/duomika?launch=duomika)** — Follow & support our official Product Hunt launch!
 - ⚔️ **[AI Game Arena (Blind Model Showdown)](https://duomika.com/arena)** — Play two mystery AI-built HTML5 games side-by-side & vote Claude vs. Gemini vs. Codex
 - 🔥 **[Daily Arcade Challenge](https://duomika.com/daily)** — One global ad-free challenge every UTC day with Emoji result cards
-- ✨ **[35+ Interactive Web Toys](https://duomika.com/collections/ai-interactive-toys)** — Including *Vibe Coding Bingo*, *LLM Token Bill Shock*, *Will AI Take Your Job?*, *Human vs AI Reaction Test* & *Spend $100B on AI*
+- ✨ **[40+ Interactive Web Toys](https://duomika.com/collections/vibe-coding-toys)** — Including *Vibe Coding Bingo*, *LLM Token Bill Shock*, *Prompt Golf*, *AI Tech Stack Roaster*, *Human WPM vs LLM*, *Hex Color Eye Test* & *Spend $100B on AI*
 - 🔬 **[31+ Real-Time Simulators](https://duomika.com/collections/browser-science-physics-simulators)** — *AI Startup Runway Roulette*, *Cyber Beat Machine 808*, *Gravity Galaxy Sandbox*, *Visual Neural Network*, *Quantum Qubit Lab*
 - ⚡ **[30 Offline Dev Micro-Apps](https://duomika.com/collections/free-offline-developer-micro-apps)** — *Focus Flow Studio*, *Palette & WCAG Forge*, *Offline QR Studio*, *JWT/JSON/Regex Tools*
 
