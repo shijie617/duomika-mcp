@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["shijie617"],
+  "name": "Duomika Arcade & Creator Studio MCP",
+  "description": "Official Streamable HTTP MCP server for Duomika (duomika.com) to browse 195+ ad-free HTML5/WebGL games, check live AI Game Jams, publish builds, and hot-patch games in-place.",
+  "url": "https://duomika.com/api/mcp",
+  "documentation": "https://duomika.com/for-agents"
+}

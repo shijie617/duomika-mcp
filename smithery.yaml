@@ -1,0 +1,11 @@
+startCommand:
+  type: http
+  url: https://duomika.com/api/mcp
+  configSchema:
+    type: object
+    properties:
+      apiToken:
+        type: string
+        title: Duomika Personal MCP Token (Optional)
+        description: Optional Bearer token (dmk_live_...) from your Duomika creator profile for publish_game, update_game, and studio tools. Leave blank for public read-only tools.
+    required: []
