@@ -1,5 +1,7 @@
 # Duomika Remote MCP Server (`duomika-mcp`)
 
+> **Languages**: **English** · [简体中文指南（用 Claude Code / Codex / Cursor 一键发布 AI HTML5 游戏）](./README.zh-CN.md)
+
 [![Duomika MCP connector](https://glama.ai/mcp/connectors/com.duomika/duomika/badges/score.svg)](https://glama.ai/mcp/connectors/com.duomika/duomika)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-38bdf8?style=flat-square)](https://duomika.com/for-agents)
 [![Zero Ads](https://img.shields.io/badge/Lab-300%2B%20Ad--Free%20Apps-34d399?style=flat-square)](https://duomika.com)
